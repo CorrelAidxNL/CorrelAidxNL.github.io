@@ -2,5 +2,5 @@
 # Newsletter Settings
 newsletter_title: "Join our mailing list"
 newsletter_description: "Do you want to change the world together with us?" # Add descriptions to the form.
-newsletter_identifier: "dashboard.mailerlite.com/forms/257414/78748110521631819/share" # Add your form url.
+newsletter_identifier: "civi.correlaid.org/civicrm/newsletter-volunteer" # form url without https://
 newsletter_button: "Subscribe"
